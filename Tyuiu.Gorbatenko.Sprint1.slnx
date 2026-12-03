@@ -1,4 +1,9 @@
 <Solution>
+  <Folder Name="/Task0/">
+    <Project Path="Tyuiu.GorbatenkoKR.Sprint1.Task0.V7.Lib/Tyuiu.GorbatenkoKR.Sprint1.Task0.V7.Lib.csproj" Id="789df903-1815-47b2-bb5f-dcb98de5349d" />
+    <Project Path="Tyuiu.GorbatenkoKR.Sprint1.Task0.V7.Test/Tyuiu.GorbatenkoKR.Sprint1.Task0.V7.Test.csproj" Id="6cbca9e5-389a-44e8-a088-75596b4a265d" />
+    <Project Path="Tyuiu.GorbatenkoKR.Sprint1.Task0.V7/Tyuiu.GorbatenkoKR.Sprint1.Task0.V7.csproj" Id="43c4fdb7-f30d-4fa2-a710-4ac788edfd03" />
+  </Folder>
   <Folder Name="/Task4/">
     <Project Path="Tyuiu.GorbatenkoKR.Sprint1.Task4.V30.Lib/Tyuiu.GorbatenkoKR.Sprint1.Task4.V30.Lib.csproj" />
     <Project Path="Tyuiu.GorbatenkoKR.Sprint1.Task4.V30.Test/Tyuiu.GorbatenkoKR.Sprint1.Task4.V30.Test.csproj" />
@@ -13,5 +18,10 @@
     <Project Path="Tyuiu.GorbatenkoKR.Sprint1.Task6.V6.Lib/Tyuiu.GorbatenkoKR.Sprint1.Task6.V6.Lib.csproj" />
     <Project Path="Tyuiu.GorbatenkoKR.Sprint1.Task6.V6.Test/Tyuiu.GorbatenkoKR.Sprint1.Task6.V6.Test.csproj" />
     <Project Path="Tyuiu.GorbatenkoKR.Sprint1.Task6.V6/Tyuiu.GorbatenkoKR.Sprint1.Task6.V6.csproj" />
+  </Folder>
+  <Folder Name="/Task7/">
+    <Project Path="Tyuiu.GorbatenkoKR.Sprint1.Task7.V22.Lib/Tyuiu.GorbatenkoKR.Sprint1.Task7.V22.Lib.csproj" />
+    <Project Path="Tyuiu.GorbatenkoKR.Sprint1.Task7.V22.Test/Tyuiu.GorbatenkoKR.Sprint1.Task7.V22.Test.csproj" />
+    <Project Path="Tyuiu.GorbatenkoKR.Sprint1.Task7.V22/Tyuiu.GorbatenkoKR.Sprint1.Task7.V22.csproj" />
   </Folder>
 </Solution>

@@ -4,7 +4,7 @@
 {
     static void Main(string[] args)
     {
-        Console.Title = "Спринт #1 | Task5 | Variant 2";
+        Console.Title = ("Спринт #1 | Task5 | Variant 2"                        );
 
         Console.WriteLine("****************************************************");
         Console.WriteLine("* Спринт #1                                        *");

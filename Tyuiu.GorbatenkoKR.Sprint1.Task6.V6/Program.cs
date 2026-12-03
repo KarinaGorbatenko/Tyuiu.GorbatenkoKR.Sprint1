@@ -19,7 +19,7 @@ using Tyuiu.GorbatenkoKR.Sprint1.Task6.V6.Lib;
 
         Console.WriteLine("********************************************************");
         Console.WriteLine("* Спринт #1");
-        Console.WriteLine("* Тема: Работа со строками. Класс String");
+        Console.WriteLine("* Тема: Работа со строками Класс String");
         Console.WriteLine("* Задание #1.6");
         Console.WriteLine("* Вариант #6");
         Console.WriteLine("* Выполнила: Горбатенко К. Р. | ИСПБ-26-1");
