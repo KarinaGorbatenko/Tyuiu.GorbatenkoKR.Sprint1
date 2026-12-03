@@ -29,6 +29,7 @@ using Tyuiu.GorbatenkoKR.Sprint1.Task6.V6.Lib;
         Console.WriteLine("* удалив из них первую букву.");
         Console.WriteLine("********************************************************");
         Console.WriteLine("* ИСХОДНЫЕ ДАННЫЕ:");
+        Console.WriteLine("Текст, введенный пользователем");
         Console.WriteLine("********************************************************");
 
         DataService ds = new DataService();

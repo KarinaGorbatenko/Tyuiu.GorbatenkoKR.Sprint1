@@ -19,6 +19,7 @@ class Program
         Console.WriteLine("* Ответ округлить до 3 знаков после запятой."            );
         Console.WriteLine("********************************************************");
         Console.WriteLine("* ИСХОДНЫЕ ДАННЫЕ:"                                      );
+        Console.WriteLine("Формула: (x + y^3) / (e^2 - y)");
 
         Console.Write("Введите x: "                                                 );
         double x = Convert.ToDouble(Console.ReadLine());

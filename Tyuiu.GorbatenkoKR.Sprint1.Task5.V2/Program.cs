@@ -21,6 +21,7 @@
         Console.WriteLine("****************************************************");
 
         Console.WriteLine("* ИСХОДНЫЕ ДАННЫЕ:");
+        Console.WriteLine("Температура в градусах Фаренгейта");
 
         Console.Write("Введите температуру в Фаренгейтах: ");
         double temp = Convert.ToDouble(Console.ReadLine());

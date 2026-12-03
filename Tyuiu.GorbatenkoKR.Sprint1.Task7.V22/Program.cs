@@ -20,7 +20,10 @@ class Program
         Console.WriteLine("************************************************************");
         Console.WriteLine("* ИСХОДНЫЕ ДАННЫЕ:                                         *");
         Console.WriteLine("************************************************************");
-
+        Console.WriteLine("* Формула:                                                  ");
+        Console.WriteLine(" z = (1 - tan(x))^(ctg(x)) + cos(x - y)                     ");
+        Console.WriteLine("************************************************************");
+        
         Console.WriteLine("Введите значение x:");
         double x = Convert.ToDouble(Console.ReadLine());
 
