@@ -35,7 +35,7 @@ using Tyuiu.GorbatenkoKR.Sprint1.Task6.V6.Lib;
         DataService ds = new DataService();
 
         Console.WriteLine("Введите строку:");
-        string str = Console.ReadLine();
+        string str = Console.ReadLine() ?? "";
 
         Console.WriteLine("********************************************************");
         Console.WriteLine("* РЕЗУЛЬТАТ:");
