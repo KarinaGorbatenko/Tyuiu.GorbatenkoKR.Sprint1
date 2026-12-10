@@ -5,8 +5,8 @@ namespace Tyuiu.GorbatenkoKR.Sprint1.Task4.V30.Lib
     {
         public double Calculate(double x, double y)
         {
-            return (x + Math.Pow(y, 3)) /
-                   (Math.Pow(Math.E, 2) - y);
+            return Math.Round(
+                   (x + Math.Pow(y, 3)) / Math.Exp(2 - y), 3);
         }
     }
 }

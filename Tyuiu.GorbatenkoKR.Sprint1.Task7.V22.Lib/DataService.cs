@@ -8,7 +8,7 @@ namespace Tyuiu.GorbatenkoKR.Sprint1.Task7.V22.Lib
             double res = Math.Pow(1 - Math.Tan(x), 1 / Math.Tan(x))
                           + Math.Cos(x - y);
 
-            return res;
+            return Math.Round(res, 3);
         }
     }
     
